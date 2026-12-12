@@ -4,7 +4,7 @@ Integrating ESM-2 and Evoformer Representations for Linear B-Cell Epitope Predic
 
 ## Release status
 
-The candidate 03 implementation and original annotated training FASTA are pending source verification. This repository is not yet a runnable release.
+The candidate model implementation and original annotated training FASTA are pending source verification. This repository is not yet a runnable release.
 
 ## Planned contents
 
